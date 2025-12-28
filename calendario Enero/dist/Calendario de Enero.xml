@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch4jConfig>
+  <dontWrapJar>false</dontWrapJar>
+  <headerType>gui</headerType>
+  <jar>C:\Users\acer\Documents\git y git hub\calendarioDeEnero\calendario Enero\dist\calendario_Enero.jar</jar>
+  <outfile>C:\Users\acer\Documents\git y git hub\calendarioDeEnero\calendario Enero\dist\Calendario.java.exe</outfile>
+  <errTitle></errTitle>
+  <cmdLine></cmdLine>
+  <chdir>.</chdir>
+  <priority>normal</priority>
+  <downloadUrl></downloadUrl>
+  <supportUrl></supportUrl>
+  <stayAlive>false</stayAlive>
+  <restartOnCrash>false</restartOnCrash>
+  <manifest></manifest>
+  <icon>C:\Users\acer\Downloads\1492608034-17-calender-schedule-time-management-control-day_83385.ico</icon>
+  <jre>
+    <path>%JAVA_HOME%;%PATH%</path>
+    <requiresJdk>false</requiresJdk>
+    <requires64Bit>false</requires64Bit>
+    <minVersion>1.8.0_471</minVersion>
+    <maxVersion></maxVersion>
+  </jre>
+</launch4jConfig>
